@@ -1,0 +1,41 @@
+name: Terraform Dynatrace
+
+on:
+  pull_request:
+    paths:
+      - "environments/prod/**" # only runs if changed file lies in prod
+  push:
+    branches: [main]
+    paths:
+      - "environments/prod/**"
+
+jobs:
+  plan:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    environment: prod
+    env:
+      DT_ENV_URL: ${{ secrets.DT_ENV_URL }}
+      DT_PLATFORM_URL: ${{ secrets.DT_PLATFORM_URL }}
+      DT_API_TOKEN: ${{ secrets.DT_API_TOKEN }}
+      DT_CLIENT_ID: ${{ secrets.DT_CLIENT_ID }}
+      DT_CLIENT_SECRET: ${{ secrets.DT_CLIENT_SECRET }}
+      DT_ACCOUNT_ID: ${{ secrets.DT_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+      - run: terraform -chdir=environments/prod init
+      - run: terraform -chdir=environments/prod plan
+
+  apply:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: prod
+    env:
+      DYNATRACE_ENV_URL: ${{ secrets.DYNATRACE_ENV_URL }}
+      DYNATRACE_PLATFORM_TOKEN: ${{ secrets.DYNATRACE_PLATFORM_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+      - run: terraform -chdir=environments/prod init
+      - run: terraform -chdir=environments/prod apply -auto-approve

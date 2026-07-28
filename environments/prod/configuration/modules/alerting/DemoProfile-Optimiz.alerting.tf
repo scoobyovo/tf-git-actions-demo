@@ -1,3 +1,5 @@
+# ID vu9U3hXa3q0AAAABABhidWlsdGluOmFsZXJ0aW5nLnByb2ZpbGUABnRlbmFudAAGdGVuYW50ACRlOTRmMWYyZi1iNmNmLTMxNjktYjJjYy00MGUzNTQ4MGNkZTe-71TeFdrerQ
+# LEGACY_ID e94f1f2f-b6cf-3169-b2cc-40e35480cde7
 resource "dynatrace_alerting" "DemoProfile-Optimiz" {
   name = "DemoProfile - Optimiz"
   rules {

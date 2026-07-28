@@ -1,3 +1,5 @@
+# ID vu9U3hXa3q0AAAABABhidWlsdGluOmFsZXJ0aW5nLnByb2ZpbGUABnRlbmFudAAGdGVuYW50ACRjMjFmOTY5Yi01ZjAzLTMzM2QtODNlMC00ZjhmMTM2ZTc2ODK-71TeFdrerQ
+# LEGACY_ID c21f969b-5f03-333d-83e0-4f8f136e7682
 resource "dynatrace_alerting" "Default" {
   name = "Default"
   rules {

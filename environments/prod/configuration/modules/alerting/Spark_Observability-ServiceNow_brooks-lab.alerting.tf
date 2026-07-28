@@ -1,6 +1,8 @@
+# ID vu9U3hXa3q0AAAABABhidWlsdGluOmFsZXJ0aW5nLnByb2ZpbGUABnRlbmFudAAGdGVuYW50ACQ1YTQ0OWQzZC0zNGZkLTM1MTctOWRiNC0wNzk1NmVjOTBkZGG-71TeFdrerQ
+# LEGACY_ID 5a449d3d-34fd-3517-9db4-07956ec90dda
 resource "dynatrace_alerting" "Spark_Observability-ServiceNow_brooks-lab" {
   name            = "Spark Observability - ServiceNow brooks-lab"
-  management_zone = "vu9U3hXa3q0AAAABABhidWlsdGluOm1hbmFnZW1lbnQtem9uZXMABnRlbmFudAAGdGVuYW50ACRjMDlhZTM4YS01MzRkLTM2ZjYtOGUzZS1jMDcxNTlkY2VlNWG-71TeFdrerQ"
+  management_zone = "${var.dynatrace_management_zone_v2.Spark_Observability.id}"
   rules {
     rule {
       delay_in_minutes = 0

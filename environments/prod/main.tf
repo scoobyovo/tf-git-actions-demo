@@ -8,3 +8,12 @@ terraform {
 }
 
 provider "dynatrace" {}
+
+module "management_zone_v2" {
+    source = "./configuration/modules/management_zone_v2"
+}
+
+module "alerting" {
+  source = "./configuration/modules/alerting"
+  dynatrace_management_zone_v2 = module.management_zone_v2.dynatrace_management_zone_v2
+}

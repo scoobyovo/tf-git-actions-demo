@@ -22,7 +22,7 @@ jobs:
       DYNATRACE_CLIENT_SECRET: ${{ secrets.DYNATRACE_CLIENT_SECRET }}
       DYNATRACE_ACCOUNT_ID: ${{ secrets.DYNATRACE_ACCOUNT_ID }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: hashicorp/setup-terraform@v3
       - run: terraform -chdir=environments/prod init
       - run: terraform -chdir=environments/prod plan
@@ -33,7 +33,7 @@ jobs:
     environment: prod
     env:
       DYNATRACE_ENV_URL: ${{ secrets.DYNATRACE_ENV_URL }}
-      DYNATRACE_PLATFORM_TOKEN: ${{ secrets.DYNATRACE_PLATFORM_TOKEN }}
+      DYNATRACE_PLATFORM_TOKEN: ${{ secrets.DYNATRACE_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: hashicorp/setup-terraform@v3

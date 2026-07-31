@@ -33,7 +33,7 @@ jobs:
     environment: prod
     env:
       DYNATRACE_ENV_URL: ${{ secrets.DYNATRACE_ENV_URL }}
-      DYNATRACE_PLATFORM_TOKEN: ${{ secrets.DYNATRACE_API_TOKEN }}
+      DYNATRACE_API_TOKEN: ${{ secrets.DYNATRACE_API_TOKEN }}
     steps:
       - uses: actions/checkout@v6
       - uses: hashicorp/setup-terraform@v3

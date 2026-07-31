@@ -1,5 +1,5 @@
-resource "dynatrace_alerting" "TestNew" {
-  name = "TestNew"
+resource "dynatrace_alerting" "TestNewest" {
+  name = "TestNewest"
   rules {
     rule {
       delay_in_minutes = 0

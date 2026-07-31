@@ -22,7 +22,7 @@ jobs:
       DYNATRACE_CLIENT_SECRET: ${{ secrets.DYNATRACE_CLIENT_SECRET }}
       DYNATRACE_ACCOUNT_ID: ${{ secrets.DYNATRACE_ACCOUNT_ID }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: hashicorp/setup-terraform@v3
       - run: terraform -chdir=environments/prod init
       - run: terraform -chdir=environments/prod plan

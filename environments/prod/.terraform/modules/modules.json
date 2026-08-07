@@ -1,1 +1,0 @@
-{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"alerting","Source":"./configuration/modules/alerting","Dir":"configuration/modules/alerting"},{"Key":"management_zone_v2","Source":"./configuration/modules/management_zone_v2","Dir":"configuration/modules/management_zone_v2"}]}

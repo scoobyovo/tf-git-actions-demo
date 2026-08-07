@@ -5,7 +5,7 @@ provider "registry.terraform.io/dynatrace-oss/dynatrace" {
   version     = "1.101.1"
   constraints = "1.101.1"
   hashes = [
-    "h1:6vrJnkrUzNJ9pPHiJPMTsom6gZC1U+DYfRl0vNuz8z8=",
+    "h1:CxEM17zKB8YQwQzkERrllmZ56tI9BCBSQ4Bee7fXjqQ=",
     "zh:048950a558898d3bf590de5cbb7b126395487e4529a008c36f3fbf6e6ca405a0",
     "zh:0c21078ed4f5444a1e28cd05d160ab220092be545f2b42c136fd41393ca32d57",
     "zh:3827bbf36e5189772c10230ee6deb529773f747ead9c2680140ce75d0874ce52",
